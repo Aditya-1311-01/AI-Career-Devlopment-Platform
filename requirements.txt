@@ -1,0 +1,13 @@
+streamlit>=1.40
+python-dotenv
+pypdf
+pydantic>=2
+langchain>=0.3
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+langgraph
+faiss-cpu
+fastembed
+gTTS
